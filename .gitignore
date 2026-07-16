@@ -1,0 +1,9 @@
+# Python environment
+venv/
+__pycache__/
+
+# Datasets and large model files
+*.h5
+*.pb
+*.tflite
+/dataset/
